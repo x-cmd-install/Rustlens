@@ -14,14 +14,14 @@ x install Rustlens
 
 ## Code insight
 
-Total: **8,655** lines of code across **42** files in the top 5 languages.
+Total: **8,653** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,357 | 164 | 905 | 36 |
+| Rust | 8,355 | 165 | 905 | 36 |
 | Makefile | 212 | 1 | 23 | 1 |
 | Toml | 86 | 16 | 19 | 3 |
-| Markdown | 0 | 170 | 73 | 2 |
+| Markdown | 0 | 198 | 89 | 2 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **8,655** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.1` (2026-04-02)
-- **Last commit**: 2026-04-02
+- **Last commit**: 2026-12-22
 - **Assets in release**: 4
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **8,655** lines of code across **42** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 5 · **Merged PRs**: 1 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 71
+- **Releases**: 5 · **Merged PRs**: 1 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 83
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 5 | 1 | 0 | 0 | 0 | 71 |
-| last720d | 2024-12-31 | 5 | 1 | 0 | 0 | 0 | 71 |
+| 30d | 2026-11-22 | 0 | 0 | 5 | 0 | 0 | 12 |
+| last60d | 2026-10-23 | 0 | 0 | 5 | 0 | 0 | 12 |
+| 90d | 2026-09-23 | 0 | 0 | 5 | 0 | 0 | 12 |
+| last180d | 2026-06-25 | 0 | 0 | 5 | 0 | 0 | 12 |
+| 360d | 2025-12-27 | 5 | 1 | 5 | 0 | 0 | 83 |
+| last720d | 2025-01-01 | 5 | 1 | 5 | 0 | 0 | 83 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for Rustlens lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:55:37Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:12Z._
