@@ -14,13 +14,13 @@ x install Rustlens
 
 ## 代码洞察
 
-合计: **8,653** 行代码（覆盖前 5 种语言、共 **42** 个文件）。
+合计: **8,705** 行代码（覆盖前 5 种语言、共 **42** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 8,355 | 165 | 905 | 36 |
+| Rust | 8,405 | 168 | 909 | 36 |
 | Makefile | 212 | 1 | 23 | 1 |
-| Toml | 86 | 16 | 19 | 3 |
+| Toml | 88 | 17 | 19 | 3 |
 | Markdown | 0 | 198 | 89 | 2 |
 
 ## 源代码
@@ -31,37 +31,35 @@ x install Rustlens
 
 ## 发布
 
-- **最新版本**: `v0.2.1` (2026-04-02)
+- **最新版本**: `v0.3.0` (2026-12-22)
 - **最近提交**: 2026-12-22
-- **Release 含资产**: 4 个
+- **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 156 · **Fork**: 3 · **开放 issue**: 0 · **贡献者**: 2
+- **Star**: 155 · **Fork**: 3 · **开放 issue**: 0 · **贡献者**: 2
 
 ## 累计统计
 
-- **发布数**: 5 · **已合并 PR**: 1 · **开放 PR**: 5 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 83
+- **发布数**: 6 · **已合并 PR**: 9 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 100
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 5 | 0 | 0 | 12 |
-| last60d | 2026-10-23 | 0 | 0 | 5 | 0 | 0 | 12 |
-| 90d | 2026-09-23 | 0 | 0 | 5 | 0 | 0 | 12 |
-| last180d | 2026-06-25 | 0 | 0 | 5 | 0 | 0 | 12 |
-| 360d | 2025-12-27 | 5 | 1 | 5 | 0 | 0 | 83 |
-| last720d | 2025-01-01 | 5 | 1 | 5 | 0 | 0 | 83 |
+| 30d | 2026-11-23 | 1 | 8 | 0 | 0 | 0 | 29 |
+| last60d | 2026-10-24 | 1 | 8 | 0 | 0 | 0 | 29 |
+| 90d | 2026-09-24 | 1 | 8 | 0 | 0 | 0 | 29 |
+| last180d | 2026-06-26 | 1 | 8 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-28 | 6 | 9 | 0 | 0 | 0 | 100 |
+| last720d | 2025-01-02 | 6 | 9 | 0 | 0 | 0 | 100 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rustlens-linux-x86_64.tar.gz](https://github.com/yashksaini-coder/Rustlens/releases/download/v0.2.1/rustlens-linux-x86_64.tar.gz) | 1.9 MiB | `native/linux/x64` |
-| [rustlens-macos-aarch64.tar.gz](https://github.com/yashksaini-coder/Rustlens/releases/download/v0.2.1/rustlens-macos-aarch64.tar.gz) | 1.7 MiB | `native/darwin/arm64` |
-| [rustlens-macos-x86_64.tar.gz](https://github.com/yashksaini-coder/Rustlens/releases/download/v0.2.1/rustlens-macos-x86_64.tar.gz) | 1.9 MiB | `native/darwin/x64` |
-| [rustlens-windows-x86_64.zip](https://github.com/yashksaini-coder/Rustlens/releases/download/v0.2.1/rustlens-windows-x86_64.zip) | 2.0 MiB | `native/win/x64` |
+| [rustlens-linux-x86_64.tar.gz](https://github.com/yashksaini-coder/Rustlens/releases/download/v0.3.0/rustlens-linux-x86_64.tar.gz) | 3.2 MiB | `native/linux/x64` |
+| [rustlens-windows-x86_64.zip](https://github.com/yashksaini-coder/Rustlens/releases/download/v0.3.0/rustlens-windows-x86_64.zip) | 3.1 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -72,4 +70,4 @@ Rustlens 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:18:12Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:28:03Z._
