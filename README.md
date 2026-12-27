@@ -47,12 +47,12 @@ Total: **8,705** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 8 | 0 | 0 | 0 | 29 |
-| last60d | 2026-10-27 | 1 | 8 | 0 | 0 | 0 | 29 |
-| 90d | 2026-09-27 | 1 | 8 | 0 | 0 | 0 | 29 |
-| last180d | 2026-06-29 | 1 | 8 | 0 | 0 | 0 | 29 |
-| 360d | 2025-12-31 | 6 | 9 | 0 | 0 | 0 | 100 |
-| last720d | 2025-01-05 | 6 | 9 | 0 | 0 | 0 | 100 |
+| 30d | 2026-11-27 | 1 | 8 | 0 | 0 | 0 | 29 |
+| last60d | 2026-10-28 | 1 | 8 | 0 | 0 | 0 | 29 |
+| 90d | 2026-09-28 | 1 | 8 | 0 | 0 | 0 | 29 |
+| last180d | 2026-06-30 | 1 | 8 | 0 | 0 | 0 | 29 |
+| 360d | 2026-01-01 | 6 | 9 | 0 | 0 | 0 | 100 |
+| last720d | 2025-01-06 | 6 | 9 | 0 | 0 | 0 | 100 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Rustlens lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:15:56Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:02:50Z._
